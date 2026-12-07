@@ -243,7 +243,7 @@ padding: 8 → 6px
 
 ## 📄 License
 
-MIT © [kchorst](https://github.com/kchorst)
+Project source is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Earlier versions retain their [historical license](LICENSE-LEGACY.md).
 
 ## 🤝 Contributing
 
